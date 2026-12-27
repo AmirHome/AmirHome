@@ -81,9 +81,5 @@ Team Lead & Senior Software Engineer in Istanbul, with 18+ years of experience.
 <span align="left"> <a href="https://www.linkedin.com/in/amir-hoss/" target="_blank">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-plain-wordmark.svg" alt="Amir Hosseinzadeh" height="25"/></a>
 </span>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<span align="left"> <a href="https://twitter.com/iranian_dove" target="_blank">
-  <img src="https://img.shields.io/twitter/follow/iranian_dove?logo=twitter&style=for-the-badge" alt="amirhome" /></a>
-</span>
 </div>
 </p>
